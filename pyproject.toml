@@ -1,0 +1,15 @@
+[project]
+name = "spotify-analytics"
+version = "0.1.0"
+description = "Spotify music trends analysis with interactive visualizations using DuckDB and Altair"
+requires-python = ">=3.10"
+dependencies = [
+    "altair>=6.0.0",
+    "duckdb>=1.4.3",
+    "jupyter>=1.1.1",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+]
+
+[tool.uv]
+dev-dependencies = []
