@@ -90,6 +90,9 @@ The analysis reveals patterns such as:
 - How tempo affects danceability and energy
 - Distribution of musical keys across the catalog
 
+## Authors
+**Din Krmpotić**
+
 ## License
 
 MIT License
